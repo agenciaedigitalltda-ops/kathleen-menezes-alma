@@ -15,7 +15,7 @@ window.APP_CONFIG = {
   negocio: {
     nome: "Kathleen Menezes",
     responsavel: "Kathleen",
-    whatsapp: "",        // só números com DDD — PREENCHER
+    whatsapp: "51984232798",   // WhatsApp da Kathleen (DDD + número)
     logoUrl: "assets/logo.png",
     logoAltura: 46,      // logo horizontal (altura em px)
     nomeNaLogo: true,    // a logo já tem o nome escrito
@@ -45,7 +45,7 @@ window.APP_CONFIG = {
   /* ---------- Integrações ---------- */
   integracoes: {
     appsScriptUrl: "",   // URL do App da Web (termina em /exec) — PREENCHER
-    metaPixelId: ""      // só os números do Pixel — PREENCHER
+    metaPixelId: "373476395079917"      // Pixel - Kathleen Menezes
   },
 
   pixel: {
@@ -92,7 +92,7 @@ window.APP_CONFIG = {
 
   /* ---------- Página de venda (index.html): abertura, faixa, apresentação, carrossel e WhatsApp ---------- */
   venda: {
-    revisao: true,   // enquanto não houver WhatsApp, os botões aparecem mas não abrem nada (para a cliente revisar)
+    revisao: false,
     tituloAba: "Kathleen Menezes · ALMA",
     botao: "Quero essa experiência",
     botaoFlutuante: "Solicitar orçamento",
