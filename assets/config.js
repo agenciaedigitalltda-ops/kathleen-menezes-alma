@@ -15,7 +15,7 @@ window.APP_CONFIG = {
   negocio: {
     nome: "Kathleen Menezes",
     responsavel: "Kathleen",
-    whatsapp: "51984232798",   // WhatsApp da Kathleen (DDD + número)
+    whatsapp: "51997101808",   // WhatsApp comercial da Kathleen (DDD + número)
     logoUrl: "assets/logo.png",
     logoAltura: 46,      // logo horizontal (altura em px)
     nomeNaLogo: true,    // a logo já tem o nome escrito
